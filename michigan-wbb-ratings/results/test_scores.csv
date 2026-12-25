@@ -1,0 +1,6 @@
+,MAE,RMSE,winners,slope,games
+Raw plus-minus,14.099,17.684,0.738,0.725,1202.0
+"RAPM, shrink to zero (textbook)",11.347,14.539,0.787,1.385,1202.0
+Team ratings only,11.499,14.479,0.779,1.196,1202.0
+Box score only,11.159,14.024,0.782,1.127,1202.0
+"RAPM, shrink to box + team (ours)",10.538,13.309,0.802,1.141,1202.0
